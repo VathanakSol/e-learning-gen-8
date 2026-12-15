@@ -21,3 +21,7 @@ A static e-learning website built with HTML, CSS, and Tailwind CSS.
 - About
 - Registration
 - Login
+
+## Navigation Navbar 
+
+- Have list of navbar item and title with logo
